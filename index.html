@@ -1,97 +1,134 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Official site for SkyFrameSMP. A community-first SMP built for adventure. Jump in, build your legacy, and rise to the top.">
-    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-<link rel="shortcut icon" href="/favicon.ico" />
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-<meta name="apple-mobile-web-app-title" content="SkyFrameSMP" />
-<link rel="manifest" href="/site.webmanifest" />
-    <title>SkyFrameSMP · Home</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Official site for SkyFrameSMP. A community-first SMP built for adventure. Jump in, build your legacy, and rise to the top.">
+  <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="SkyFrameSMP" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <title>SkyFrameSMP · Home</title>
+  <link rel="stylesheet" href="index.css">
 </head>
 <body>
 
-    <!-- Top Navigation Header -->
-    <header class="topbar">
-        <a class="brand" href="/" aria-label="Skyframe SMP Home">
-            <span class="brand-mark"><img src="/favicon.png" alt="S"></span>SkyFrameSMP
-        </a>
-        <nav class="nav-container">
-  <a href="https://discord.gg/GFsrYZqEGh" class="nav-item">Discord</a>
-  <a href="https://store.skyframesmp.dev/" class="nav-item">Store</a>
-  <a href="/stats" class="nav-item">Stats</a>
-</nav>
+  <!-- Top Navigation Header -->
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Skyframe SMP Home">
+      <span class="brand-mark"><img src="/favicon.png" alt="SkyFrame Logo"></span>
+      <span>SkyFrameSMP</span>
+    </a>
 
-        
-    </header>
+    <nav class="nav-container">
+      <a href="https://discord.gg/GFsrYZqEGh" target="_blank" rel="noopener noreferrer" class="nav-item">Discord</a>
+      <a href="https://store.skyframesmp.dev/" class="nav-item">Store</a>
+      <a href="/stats" class="nav-item">Stats</a>
+    </nav>
+  </header>
 
-    <!-- Hero Landing Section -->
-    <main class="hero">
-        <div class="hero-inner">
-            <span class="hero-label">SkyFrameSMP</span>
-            <div class="logo">
-                <img src="/favicon.png" alt="Skyframe Logo">
-            </div>
-            <h1>Rule the Sky</h1>
-            <p class="sub">A community-first SMP built for adventure. Jump in, build your legacy, and rise to the top.</p>
-            
+  <!-- Hero Landing Section -->
+  <main class="hero">
+    <div class="hero-inner">
+      <div class="logo-wrapper">
+        <img src="/favicon.png" alt="Skyframe Logo" class="hero-logo">
+      </div>
+      
+      <span class="hero-label">✦ Season 5 Live Now</span>
+      
+      <h1>Rule the Sky</h1>
+      <p class="sub">A community-first SMP built for adventure. Jump in, build your legacy, and rise to the top.</p>
 
-            <!-- Action Row (IP & Play Controls) -->
-            <div class="join-row">
-                <div class="ip-pill">
-                    <span id="server-ip" aria-label="Server IP Address">play.skyframesmp.dev</span>
-                </div>
-                <button class="btn-ghost" onclick="copyIP()" id="copyIP">Copy IP</button>
-                <a class="btn-primary" href="https://beta.tuffclient.com/files/1_1UT15/WASM/" target="_blank" rel="noopener noreferrer">
-                    Play Now ↗
-                </a>
-            </div>
-            <span id="copyFeedback" class="sr-only" aria-live="polite"></span>
-
-            <!-- Operational Status -->
-            <div class="status-badge">
-                <span class="status-indicator" id="statusDot"></span>
-                <span id="statusText">Checking server status...</span>
-            </div>
-
-            <div class="explore-prompt">
-                <a class="btn-ghost scroll-link" href="#discord-section">Start exploring! ↓</a>
-            </div>
+      <!-- Action Row (IP & Play Controls) -->
+      <div class="join-row">
+        <div class="ip-pill" onclick="copyIP()" title="Click to copy IP">
+          <span class="ip-dot"></span>
+          <span id="server-ip" aria-label="Server IP Address">play.skyframesmp.dev</span>
         </div>
-    </main>
+        <button class="btn-ghost" onclick="copyIP()" id="copyBtn">Copy IP</button>
+        <a class="btn-primary" href="https://beta.tuffclient.com/files/1_1UT15/WASM/" target="_blank" rel="noopener noreferrer">
+          Play Now ↗
+        </a>
+      </div>
 
-    <!-- Discord Profile Summary Box -->
-    <section class="discord-section" id="discord-section">
-        <iframe src="https://discord.com/widget?id=1394822336967868416&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
-    </section>
+      <!-- Operational Status -->
+      <div class="status-badge">
+        <span class="status-indicator" id="statusDot"></span>
+        <span id="statusText">Checking server status...</span>
+      </div>
 
-    <!-- Feature Information Strip -->
-    <section class="info-strip">
-        <article class="info-item">
-            <h3>Game Modes</h3>
-            <p>Survival - Classic SMP</p>
-        </article>
-        <article class="info-item">
-            <h3>Community</h3>
-            <p>Join us on our <a href="https://discord.gg/GFsrYZqEGh" target="_blank" rel="noopener noreferrer">Discord server</a> to track upcoming changes, seasonal community updates, and server events.</p>
-        </article>
-        <article class="info-item">
-            <h3>Support the Server</h3>
-            <p>Unlock custom ranks, key bundles, and reward crates in our official <a href="https://store.skyframesmp.dev" target="_blank" rel="noopener noreferrer">Web Store</a> to help keep Skyframe online.</p>
-        </article>
-    </section>
+      <div class="explore-prompt">
+        <a class="scroll-link" href="#features">Start exploring ↓</a>
+      </div>
+    </div>
+  </main>
 
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 Skyframe SMP — All Rights Reserved.</p>
-    </footer>
+  <!-- Feature Information Strip -->
+  <section class="info-strip" id="features">
+    <article class="info-card">
+      <div class="card-icon">⚔️</div>
+      <h3>Classic SMP</h3>
+      <p>Pure, balanced survival gameplay built around player-driven economies, custom builds, and fair progression.</p>
+    </article>
 
-    <!-- Scripts -->
-    <script src="main.js"></script>
+    <article class="info-card">
+      <div class="card-icon">💬</div>
+      <h3>Active Community</h3>
+      <p>Join our <a href="https://discord.gg/GFsrYZqEGh" target="_blank" rel="noopener noreferrer">Discord server</a> to track upcoming patches, seasonal updates, and weekend server events.</p>
+    </article>
 
+    <article class="info-card">
+      <div class="card-icon">💜</div>
+      <h3>Support the Server</h3>
+      <p>Unlock exclusive ranks, shards, and reward crates in our official <a href="https://store.skyframesmp.dev" target="_blank" rel="noopener noreferrer">Web Store</a> to help keep Skyframe online.</p>
+    </article>
+  </section>
+
+  <!-- Discord Profile Summary Box -->
+  <section class="discord-section" id="discord-section">
+    <div class="section-header">
+      <h2>Join the Conversation</h2>
+      <p>Connect with players online right now</p>
+    </div>
+    <div class="discord-frame-wrap">
+      <iframe src="https://discord.com/widget?id=1394822336967868416&theme=dark" width="350" height="450" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="/favicon.png" alt="SkyFrame SMP">
+        <span><strong>Skyframe SMP</strong> · Rule the Sky</span>
+      </div>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="https://discord.gg/GFsrYZqEGh" target="_blank" rel="noopener noreferrer">Discord</a>
+        <a href="https://store.skyframesmp.dev/">Store</a>
+      </div>
+      <p class="copyright">© 2026 Skyframe SMP — All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    function copyIP() {
+      const ip = document.getElementById('server-ip').innerText;
+      const btn = document.getElementById('copyBtn');
+      navigator.clipboard.writeText(ip).then(() => {
+        const originalText = btn.innerText;
+        btn.innerText = 'Copied! ✓';
+        btn.classList.add('copied');
+        setTimeout(() => {
+          btn.innerText = originalText;
+          btn.classList.remove('copied');
+        }, 2000);
+      });
+    }
+  </script>
+  <script src="main.js"></script>
 </body>
 </html>
